@@ -1,11 +1,5 @@
 # Telco Customer Churn Analysis & Prediction
 
-![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-ML-orange?logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
-![License](https://img.shields.io/badge/License-MIT-lightgrey)
-
 > A complete end-to-end machine learning project to identify customers likely to churn in a telecommunications company, using Logistic Regression, Decision Tree, and Random Forest classifiers.
 
 ---
@@ -20,7 +14,7 @@
 - [Key Insights](#-key-insights)
 - [Getting Started](#-getting-started)
 - [Requirements](#-requirements)
-- [License](#-license)
+
 
 ---
 

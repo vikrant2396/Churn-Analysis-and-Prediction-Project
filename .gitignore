@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files (optional — remove if you want to commit the dataset)
+# data/*.csv
+# data/*.xls
+# data/*.xlsx
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
